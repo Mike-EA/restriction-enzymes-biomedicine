@@ -1,0 +1,260 @@
+/*-- scss:defaults --*/
+
+// =========================================================================
+// Paleta — azules sobrios, sin saturación excesiva
+// =========================================================================
+$ink:            #1B2430;   // texto principal (casi negro, con matiz azulado)
+$ink-soft:       #4A5568;   // texto secundario / metadatos
+$blue-deep:      #1F3A5C;   // azul principal — encabezados, navbar
+$blue-mid:       #3A6285;   // azul medio — enlaces, acentos activos
+$blue-pale:      #DCE6EE;   // azul muy claro — fondos suaves, separadores
+$paper:          #FCFCFB;   // fondo general (blanco roto, no puro)
+$paper-alt:      #F5F7F9;   // fondo alterno (bloques de código, callouts)
+$line:           #E1E6EA;   // líneas divisorias
+
+// =========================================================================
+// Tipografía
+// =========================================================================
+// Serif editorial para cuerpo de texto y encabezados: registro de "libro
+// científico", no de plantilla web. Monoespaciada de alta legibilidad para
+// código (necesaria para el capítulo de R).
+$font-family-serif:  "Source Serif 4", "Source Serif Pro", Georgia, serif;
+$font-family-sans:   "Inter", -apple-system, "Segoe UI", sans-serif;
+$font-family-mono:   "JetBrains Mono", "Fira Code", Consolas, monospace;
+
+$font-family-base:     $font-family-serif;
+$font-family-headings: $font-family-serif;
+$font-family-monospace: $font-family-mono;
+
+$body-color:        $ink;
+$body-bg:            $paper;
+$link-color:         $blue-mid;
+$link-hover-color:   $blue-deep;
+
+$h1-font-size: 2.1rem;
+$h2-font-size: 1.55rem;
+$h3-font-size: 1.2rem;
+$headings-color: $blue-deep;
+$headings-font-weight: 600;
+$headings-line-height: 1.25;
+
+$toc-color: $blue-mid;
+$toc-font-size: 0.82rem;
+
+$sidebar-bg: $paper-alt;
+$sidebar-fg: $ink-soft;
+
+$navbar-bg: $blue-deep;
+$navbar-fg: $paper;
+$navbar-hl: $blue-pale;
+
+$code-color: #2C4A6E;
+$code-bg: $paper-alt;
+$code-block-bg: $paper-alt;
+$code-block-border-left: 3px solid $blue-mid;
+
+$border-color: $line;
+$table-border-color: $line;
+
+/*-- scss:rules --*/
+
+// -------------------------------------------------------------------------
+// Ritmo de lectura: cuerpo de texto amplio y respirado, propio de un libro
+// -------------------------------------------------------------------------
+body {
+  font-size: 1.05rem;
+  line-height: 1.72;
+  letter-spacing: 0.1px;
+}
+
+.content p {
+  margin-bottom: 1.15rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+// -------------------------------------------------------------------------
+// Encabezados — jerarquía discreta, sin decoración innecesaria
+// -------------------------------------------------------------------------
+h1, h2, h3, h4 {
+  font-family: $font-family-sans;
+  color: $blue-deep;
+}
+
+h1.title {
+  font-weight: 700;
+  border-bottom: 1px solid $blue-pale;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  border-bottom: 1px solid $line;
+  padding-bottom: 0.3rem;
+  margin-top: 2.5rem;
+}
+
+// Numeración de secciones en tono azul medio, discreta
+.header-section-number {
+  color: $blue-mid;
+  font-weight: 500;
+}
+
+// -------------------------------------------------------------------------
+// Navbar y sidebar — sobrios, sin gradientes ni sombras marcadas
+// -------------------------------------------------------------------------
+.navbar {
+  font-family: $font-family-sans;
+  box-shadow: none;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar-title {
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+#quarto-sidebar {
+  font-family: $font-family-sans;
+  font-size: 0.9rem;
+  border-right: 1px solid $line;
+}
+
+.sidebar-item-text {
+  color: $ink-soft;
+}
+
+.sidebar-item.active > .sidebar-item-container > .sidebar-item-text {
+  color: $blue-deep;
+  font-weight: 600;
+}
+
+// -------------------------------------------------------------------------
+// Tabla de contenidos lateral derecha
+// -------------------------------------------------------------------------
+#TOC {
+  font-family: $font-family-sans;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  color: $blue-deep;
+  border-left: 2px solid $blue-mid;
+  font-weight: 600;
+}
+
+// -------------------------------------------------------------------------
+// Código — resultado "elegante" para R, con distinción código/salida
+// -------------------------------------------------------------------------
+pre.sourceCode, div.sourceCode {
+  background-color: $paper-alt;
+  border-left: $code-block-border-left;
+  border-radius: 3px;
+  padding: 0.9rem 1.1rem;
+  font-size: 0.86rem;
+}
+
+code {
+  font-family: $font-family-mono;
+}
+
+// Salida de ejecución (resultados de R): visualmente separada del código
+// fuente mediante un tono neutro y sin el filete azul del bloque de código.
+pre.cell-output, div.cell-output pre {
+  background-color: #FFFFFF;
+  border: 1px solid $line;
+  border-left: 3px solid $ink-soft;
+  border-radius: 3px;
+  font-size: 0.84rem;
+  color: $ink-soft;
+}
+
+.cell {
+  margin-bottom: 1.6rem;
+}
+
+// Botones "Mostrar código" — discretos, sin colores llamativos
+.code-fold summary, .code-tools-button {
+  color: $blue-mid;
+  font-family: $font-family-sans;
+  font-size: 0.8rem;
+}
+
+// -------------------------------------------------------------------------
+// Figuras — pensadas para vectores (SVG) sin fondo
+// -------------------------------------------------------------------------
+figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+figure img, .quarto-figure img {
+  max-width: 92%;
+  height: auto;
+}
+
+figcaption, .figure-caption {
+  font-family: $font-family-sans;
+  font-size: 0.82rem;
+  color: $ink-soft;
+  font-style: normal;
+  margin-top: 0.5rem;
+}
+
+// -------------------------------------------------------------------------
+// Callouts (notas, definiciones, advertencias) — paleta azul unificada
+// -------------------------------------------------------------------------
+div.callout {
+  border-left-color: $blue-mid;
+  border-radius: 3px;
+}
+
+div.callout-note {
+  border-left-color: $blue-mid;
+}
+
+div.callout-note .callout-header {
+  background-color: $blue-pale;
+  color: $blue-deep;
+}
+
+// -------------------------------------------------------------------------
+// Tablas — líneas finas, sin bandas de color
+// -------------------------------------------------------------------------
+.table {
+  font-size: 0.92rem;
+}
+
+.table thead th {
+  color: $blue-deep;
+  border-bottom: 2px solid $blue-mid;
+  font-weight: 600;
+}
+
+// -------------------------------------------------------------------------
+// Citas y notas al pie
+// -------------------------------------------------------------------------
+blockquote {
+  border-left: 3px solid $blue-pale;
+  color: $ink-soft;
+  font-style: italic;
+  padding-left: 1.2rem;
+}
+
+// -------------------------------------------------------------------------
+// Modo oscuro — mismo espíritu, invertido con cuidado (no negro puro)
+// -------------------------------------------------------------------------
+.quarto-dark {
+  --paper-dark: #161B22;
+  --paper-dark-alt: #1D2530;
+
+  body { background-color: var(--paper-dark); }
+
+  pre.sourceCode, div.sourceCode {
+    background-color: var(--paper-dark-alt);
+  }
+
+  pre.cell-output, div.cell-output pre {
+    background-color: #12161C;
+    border-color: #2A313C;
+  }
+}

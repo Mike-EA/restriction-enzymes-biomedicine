@@ -1,0 +1,193 @@
+# Molecular Principles, Taxonomy, and Biophysics of Restriction Systems
+
+The study of restriction enzymes constitutes a cornerstone of modern biotechnology and molecular medicine, having facilitated the birth of recombinant DNA technology and genomic engineering. Discovered as a prokaryotic immune mechanism against invasion by bacteriophages and parasitic plasmids, these catalytic tools enable the precise and reproducible fragmentation of deoxyribonucleic acid (DNA). This theoretical section provides the essential biophysical, biochemical, and kinetic foundations needed to understand the process in its native context and to translate this knowledge into experimental design *in silico* and *in vitro*.
+
+## Historical Evolution and Nomenclature of Restriction Systems
+
+Understanding restriction enzymes requires exploring their evolutionary and historical foundations. The phenomenon of host-controlled restriction-modification was first reported in the 1950s by Salvador Luria, Jean Weigle, and Giuseppe Bertani, who observed that bacteriophage $\lambda$ grown in a specific strain of *Escherichia coli* lost the ability to replicate efficiently when infecting a different bacterial strain. Subsequently, in the 1960s, the underlying molecular model was proposed, postulating that the recipient bacterium possesses endonucleases capable of degrading exogenous DNA, while its own genome is protected through specific methylations mediated by endogenous methyltransferases. In 1968, Arber and Linn demonstrated the nuclease activity of the EcoB enzyme, and Meselson and Yuan purified an analogous enzyme from *E. coli*. These early purified enzymes belonged to Type I and cleaved DNA randomly, at positions distant from the recognition sequence, which limited their usefulness for genetic manipulation.
+
+The discovery that revolutionized molecular biology occurred in 1970, when Hamilton Smith, Thomas Kelly, and Kent Wilcox isolated and characterized HindII, the first Type II restriction enzyme, obtained from *Haemophilus influenzae*. Daniel Nathans and Kathleen Danna subsequently demonstrated that controlled digestion of simian virus 40 (SV40) DNA with these enzymes produced specific, reproducible fragments on polyacrylamide gels, enabling the construction of the first physical restriction maps. This series of foundational contributions culminated in the award of the 1978 Nobel Prize in Physiology or Medicine to Arber, Smith, and Nathans.
+
+To systematize the growing catalog of described enzymes, the nomenclature proposed by Smith and Nathans was adopted. Under this convention, each enzyme's name is composed of a capitalized first letter denoting the genus of the source bacterium, followed by the second and third letters, in lowercase, corresponding to the species. A letter identifying the strain or serotype is added, along with a roman numeral indicating the chronological order of isolation within that microorganism. In the design of experimental protocols, specific prefixes are used to clarify polypeptide function: the prefix "RM" denotes fusion enzymes that integrate restriction and methylation activities within a single polypeptide chain (such as RM.BcgI); "V" designates Vsr-type endonucleases involved in DNA repair; and "C" identifies regulatory proteins of the restriction system.
+
+## Molecular Taxonomy, Catalytic Mechanisms, and Enzymatic Subclasses
+
+Restriction endonucleases are fundamental components of the restriction-modification (R-M) system in prokaryotes. They function as a primitive innate immune system, whose main role is to degrade foreign DNA—such as that of bacteriophages or plasmids—by cleaving phosphodiester bonds at specific nucleotide sequences. The organism's own genomic DNA is simultaneously protected by homologous methyltransferases that add methyl groups, preventing recognition and subsequent catalytic digestion.
+
+Modern molecular taxonomy classifies restriction enzymes into four main types (I, II, III, and IV). This classification is based not solely on linear amino acid sequence, but on the following complex bioinformatic and structural criteria:
+
+**Subunit composition:** whether the restriction and modification activities reside within the same multi-subunit protein complex or in independent polypeptides.
+
+**Cofactor requirement:** the absolute dependence on compounds such as adenosine triphosphate (ATP), S-adenosylmethionine (SAM), and magnesium ions (Mg$^{2+}$).
+
+**Specificity and asymmetry of the recognition site:** continuous or interrupted palindromic sequences, or non-palindromic asymmetric sequences.
+
+**Cleavage site relative to the binding site:** whether cleavage occurs precisely within the target sequence or at variable distances (up to thousands of base pairs) via motor-protein-dependent linear translocation.
+
+### General Mechanisms of Catalysis and Phosphodiester Bond Cleavage
+
+Despite their structural diversity, most restriction endonucleases share a common catalytic chemistry for hydrolyzing the DNA backbone, generating a 5'-phosphate group and a 3'-hydroxyl end.
+
+Hydrolysis of the phosphodiester bond typically occurs through an in-line bimolecular nucleophilic substitution (S${N}$`<!-- -->`{=html}2) mechanism. The nucleophilic attack is carried out by an activated water molecule on the central phosphorus atom. This process produces a pentacoordinate transition state and results in inversion of the stereochemical configuration at the chiral phosphorus.
+
+#### The Coordinating Role of Divalent Metal Ions
+
+Catalysis is strictly dependent on divalent cations, with Mg${2+}$ being the physiological cofactor par excellence. Depending on the enzyme's structural family, one-, two-, or three-metal-ion mechanisms are employed. In **nucleophile activation**, the Mg${2+}$ ion coordinates an exogenous water molecule, lowering its *pK$_{a}$* to facilitate deprotonation and generate the reactive hydroxide ion (OH$^{-}$); **electrostatic stabilization** stabilizes the transient negative charge distributed across the non-bridging phosphate oxygens in the pentacoordinate transition state; while **leaving-group facilitation** coordinates directly with the departing 3' oxygen to neutralize its charge and stabilize its release.
+
+The most ubiquitous and structurally conserved catalytic motif in these enzymes is the PD-(D/E)XK domain, in which aspartate (D) and glutamate (E) residues act as direct ligands for magnesium ion coordination, while lysine (K) positions the catalytic water molecule or organizes the hydrogen-bond network.
+
+### Type I Restriction Enzymes
+
+*Quaternary structure and genomic composition*. Type I enzymes are large heterotrimeric or oligomeric molecular complexes composed of three distinct gene products encoded by the *hsd* loci (*Host Specificity Determination*). As proteins with quaternary structure—the most complex structural level found in proteins—each subunit has a specific function to ensure the biological process succeeds. Thus, the **HsdR** subunit is responsible for endonuclease activity and for the translocase motor function; it contains ATP-dependent helicase domains of the SF2 superfamily. **HsdM**, the modification subunit, is responsible for transferring methyl groups from SAM to DNA. The specificity subunit (**HsdS**) contains two independent target recognition domains (TRDs) that dictate the combinatorial specificity of the target site.
+
+*Catalytic and translocation mechanism*. Type I enzymes recognize a bipartite, asymmetric nucleotide sequence, for example 5'-GACNNNNNNGTCG-3'. Following specific binding of the HsdS subunit to unmethylated DNA, a conformational change occurs that activates the helicase motors of the HsdR subunits.
+
+Using free energy from ATP hydrolysis, the enzyme acts as a molecular pump, remaining anchored at the recognition site while reeling DNA through itself in both directions, generating DNA loops. Strand cleavage occurs non-specifically when translocation is mechanically obstructed, typically upon collision of two enzyme complexes translocating in opposite directions or upon encountering topological barriers, at distances ranging from 400 to 7,000 base pairs from the original site.
+
+### Type II Restriction Enzymes
+
+These represent the most widely exploited class in classical molecular biology and biotechnology, owing to their high specificity and predictability. They generally do not require ATP and cleave DNA within, or at short, fixed distances from, their recognition site. Owing to their considerable structural and functional heterogeneity, they are divided into multiple subclasses.
+
+The IIP subclass—termed orthodox or palindromic in the literature—of Type II restriction enzymes comprises homodimers that recognize perfectly palindromic inverted-repeat sequences (4 to 8 bp in length, such as EcoRI or HindIII). Each monomer symmetrically cleaves one phosphodiester bond per strand within the site, leaving blunt or cohesive (*sticky*) ends with 5' or 3' overhangs.
+
+Displaced, or Type IIS, enzymes recognize non-palindromic asymmetric sequences. For example, FokI recognizes 5'-GGATG-3' and cleaves at a fixed distance downstream of the site, 9 to 13 nucleotides away. They commonly operate as monomers during recognition but require transient, catalytic-domain-mediated dimerization to efficiently cleave both strands.
+
+The fused, bifunctional Type IIG subclass comprises single-polypeptide-chain proteins that physically fuse the restriction and modification (R-M) domains. Their activity is allosterically stimulated by SAM, and they cleave outside the recognition site.
+
+Type II restriction enzymes belonging to the IIT subclass—also known as heterodimers or exotic forms—are composed of two distinct catalytic subunits that independently cleave the *top* and *bottom* strands of asymmetric sequences.
+
+*Type II catalytic mechanism.* The classical molecular mechanism of Type II enzymes (such as EcoRI or BamHI) is governed by the PD-(D/E)XK structural fold. Upon binding the DNA major groove, the enzyme induces a severe conformational distortion of the double helix known as *kinking* (severe bending of the DNA axis). This distortion of molecular geometry optimizes the proximity between the active-site amino acids, the Mg$^{2+}$ ions, and the target phosphodiester bond, drastically reducing the activation energy required for simultaneous, symmetric hydrolysis of both strands.
+
+### Type III Restriction Enzymes
+
+Type III enzymes are oligomeric complexes formed by the combination of two essential globular proteins. The modification subunit (Mod) exclusively recognizes the target DNA sequence and performs methylation; it possesses SAM-binding domains. The restriction subunit (Res) contains helicase structural motifs that hydrolyze ATP, as well as endonuclease domains.
+
+*Site-recognition and collision mechanism.* Unlike other systems, Type III enzymes recognize short, non-palindromic asymmetric sequences, for example 5'-CAGCAG-3'. However, for cleavage to occur efficiently, the DNA substrate must contain two recognition sites in inverted relative orientation (5'-CAGCAG-3'\<-----\>3'-GACGTC-5') within the same molecule.
+
+After SAM-dependent binding of the protein complex, ATP hydrolysis is not used to pump and progressively translocate large DNA loops, but rather to induce an allosteric structural change enabling linear diffusion, or three-dimensional "sliding," of the enzyme along the strand. When two complexes sliding in opposite directions meet or collide, activation of the Res subunit's nuclease domain is triggered, effecting precise cleavage at a distance of approximately 25 to 27 base pairs 3' relative to one of the recognition sites.
+
+### Type IV Restriction Enzymes
+
+Type IV restriction enzymes break drastically with the classical R-M system dogma. They are not paired with an internal, protective methyltransferase. On the contrary, their exclusive biological molecular target is DNA that has undergone epigenetic or foreign modifications, such as methylation (methylcytosine, hydroxymethylcytosine) or glucosylation (typically introduced by phages to evade classical Type I, II, or III restriction enzymes). They possess a GTP-binding domain.
+
+*Structural diversity and mechanism*. The best-characterized methylation-dependent restriction system (MDRS) is the McrBC complex of *Escherichia coli*. **McrB** functions as the specific recognition subunit, detecting dinucleotides that contain modified cytosines, while **McrC** acts as the effector nuclease subunit.
+
+The catalytic mechanism of Type IV enzymes strictly depends on GTP hydrolysis rather than ATP. Binding of McrB to methylated cytosines induces assembly of a higher-order oligomeric complex (hexameric or dodecameric rings) that recruits McrC. The complex undergoes GTP-stimulated translocation and generates double-strand endonucleolytic breaks at variable positions, commonly located 40 to 80 base pairs apart between the two modified recognition sites.
+
+## Thermodynamics of Star Activity and *In Vitro* Biophysical Optimization
+
+The fidelity of Type II restriction enzymes is a highly refined thermodynamic and kinetic phenomenon. Under optimal physiological conditions, these proteins exhibit extraordinary specificity, discriminating between their canonical target sequence (*cognate* site) and non-canonical sequences differing by a single base pair (*non-cognate* sites) by cleavage-rate factors that exceed an order of magnitude, ranging from 10$^{5}$ to 10$^{6}$.
+
+However, fidelity is not an absolute constant. Under altered *in vitro* biophysical conditions—such as pH deviations, low ionic strength, addition of organic co-solvents, or substitution of metal cofactors—endonucleases undergo a relaxation of their sequence specificity, a phenomenon known as **star activity**, commonly denoted R$^{*}$ activity.
+
+From the perspective of molecular biophysics, star activity does not represent a random loss of enzymatic function or partial denaturation; on the contrary, it is a thermodynamic transition toward a state of lower energetic stringency, in which the enzyme stabilizes the catalytic transition state at specific secondary sequences (*star* sites), revealing the underlying energy landscape of the protein-DNA interaction.
+
+### Energy Landscape and Thermodynamics of Protein-DNA Interaction Activation
+
+Specific DNA recognition is governed by the **induced-fit conformational coupling** principle and the diffusivity-versus-affinity paradox. The thermodynamic profile can be modeled through changes in Gibbs free energy ($\Delta G$), enthalpy ($\Delta H$), and entropy ($\Delta S$) during the transition from non-specific binding to the catalytically competent complex.
+
+#### Enthalpic vs. Entropic Discrimination
+
+Initial binding to a non-specific, or *non-cognate*, site is governed primarily by long-range electrostatic interactions between the enzyme's positively charged side chains (lysine and arginine residues) and the phosphates of the DNA backbone. This process is driven by a positive entropic component ($\Delta S > 0$), arising from the release of counterions (Na$^{+}$, K$^{+}$) and structured water molecules from the solvation shell.
+
+In contrast, the transition toward the cleavage (*cognate*) site involves severe structural remodeling, beginning with **enthalpic adjustment**, in which a highly dense and cooperative network of direct hydrogen bonds and Van der Waals interactions forms between the active-site amino acids and the nitrogenous bases in the DNA major groove; this is followed by a drastic loss of conformational freedom, known as entropic penalty, resulting from rigid packing of the interface.
+
+The net difference in binding free energy between the canonical site and the star site is defined as:
+
+::: center
+$\Delta \Delta$
+:::
+
+Under optimal conditions, $\Delta \Delta G$ is sufficiently positive—typically between 15 and 30 kJ/mol—to prevent the enzyme from remaining at the *star* site long enough to effect cleavage. When the biophysical parameters of the medium reduce this energy barrier ($\Delta \Delta \Delta G \rightarrow 0$), star activity manifests exponentially.
+
+### Biophysical Factors Determining Star Activity
+
+#### Substitution of Divalent Cations (Mg$^{2+}$ for Mn$^{2+}$)
+
+The Mg$^{2+}$ ion has a rigid hydration radius and a strict octahedral coordination geometry. In the active site of an endonuclease—for example, in the PD-D/E-XK motif—the carboxylic ligands must be positioned at exact molecular distances to coordinate the metal without losing its inner hydration shell.
+
+When Mg$^{2+}$ is experimentally substituted by Mn$^{2+}$, Co$^{2+}$, or Zn$^{2+}$, the geometric constraints relax due to the larger ionic radius and lower charge density of Mn$^{2+}$, its capacity to adopt alternative or more flexible coordination geometries, and its greater affinity for nitrogen/sulfur ligands compared with oxygen. Thermodynamically, Mn$^{2+}$ lowers the free energy of the transition state ($\Delta G$) for non-canonical sequences, allowing nucleophilic attack to occur even when the orbital alignment among the catalytic water, the phosphate, and the lysine residue is not geometrically perfect.
+
+#### Dielectric Constant of the Medium and Organic Agents
+
+The addition of water-miscible organic solvents drastically alters the dielectric constant of the medium ($\epsilon$). Glycerol, frequently used as a cryoprotectant in enzyme stocks at concentrations $> 5\%$ v/v, reduces the polarity of the solution. This molecular change affects the thermodynamic equilibrium in two ways:
+
+1\. **Allosteric modulation:** according to Coulomb's Law, a reduction in $\epsilon$ increases the strength of electrostatic interactions between charges. This intensifies non-specific attraction between the enzyme and DNA, increasing the enzyme's overall residence time on non-target sequences.
+
+2\. **Thermodynamic water activity (*a*$_{w}$):** solvents such as glycerol or DMSO sequester free water molecules, reducing osmotic pressure and *a*${w}$. Specific *cognate* recognition requires the thermodynamically costly exclusion of interfacial water molecules at the binding site. As *a*${w}$ decreases, the energetic penalty for desolvation diminishes, facilitating the stabilization of complexes at *star* sites that retain a greater degree of conformational mismatch.
+
+### Enzyme Concentration and Stoichiometric Over-Loading Effect
+
+At physiological or balanced *in vitro* concentrations, reaction rate is governed by the Michaelis-Menten parameters (*K*$_{m}$ and *k*$_{cat}$). Affinity for the canonical site is orders of magnitude greater than for the star site (*K*$_{m,cognate}$ $\ll$ *K*${m,star}$). However, when a massive stoichiometric excess of enzyme relative to available target sites exists (over-digestion), *cognate* sites become instantaneously saturated. The remaining free-enzyme fraction, driven by the high chemical concentration, occupies lower-affinity (*star*) sites. Under these saturating conditions, the rate of cleavage at star sites is no longer negligible.
+
+### Extreme pH and Ionic Strength Deviations
+
+Catalysis depends on the deprotonation of a water molecule to generate the OH$^{-}$ nucleophile, a process assisted by the side chains of aspartate or glutamate. An elevated alkaline pH artificially increases the local concentration of hydroxide ions, or facilitates deprotonation of the catalytic water without requiring the strict geometric assistance of the *cognate* site's molecular microenvironment.
+
+On the other hand, low ionic strength (low NaCl or KCl concentrations) reduces charge screening of the double helix. With insufficient counterions available to neutralize the phosphate backbone, any electrostatic interaction with the protein surface is stabilized in a promiscuous manner, driving the enzyme toward the star catalytic pathway.
+
+### Biophysical Optimization Strategies and Redesign of High-Fidelity Restriction Enzymes
+
+To mitigate star activity and enable robust, quantitative molecular analyses, protein engineering and biophysical optimization have developed advanced methodologies.
+
+#### Surface Engineering and Charge Reversal
+
+Modern high-fidelity variants (HF enzymes) are not obtained by modifying direct catalytic residues, as this would abolish activity; rather, they result from the selective attenuation of non-specific electrostatic interactions at the periphery of the DNA-binding channel.
+
+Through site-directed mutagenesis, positively charged amino acid residues (such as lysine or arginine) that interact purely with the phosphate backbone without discriminating between bases are substituted with neutral (such as alanine) or negatively charged (such as glutamic acid) amino acids. This alteration reduces overall baseline DNA affinity. Although affinity for the *cognate* site decreases slightly, affinity for *star* sites falls below the thermal stability threshold. The effective $\Delta \Delta G$ increases net, conferring on the enzyme a fidelity window that tolerates massive fluctuations in reaction buffer components.
+
+#### Allosteric Control and Macromolecular Buffers
+
+Optimization of modern buffering systems replaces classical destabilizing agents with inert, high-molecular-weight polymers, such as polyethylene glycol (PEG), at controlled concentrations to mimic the macromolecular crowding of the bacterial cytoplasm. This destabilizes the enzyme's native, closed conformation and kinetically restricts free three-dimensional sliding of the protein across sequences containing molecular mismatches.
+
+## Epigenetic Modifications, Isoschizomerism, and Methylation Assays
+
+Epigenetic modifications in DNA consist of the covalent addition of chemical groups to nitrogenous bases without altering the underlying nucleotide sequence. In prokaryotes, these modifications are part of R-M systems and act as global regulatory signals for the cell cycle and replication. In eukaryotes, they determine chromatin architecture and cellular differentiation. The three most abundant and biologically relevant modifications that alter the topology of the DNA major groove are **N6-methyladenine (6mA)**, **N4-methylcytosine (4mC)**, and **C5-methylcytosine (5mC)**.
+
+N6-methyladenine modification predominates in bacteria, mediated by the Dam adenine methyltransferase, and is key to regulating DNA replication and mismatch repair. Common in thermophilic bacteria and archaea, N4-methylcytosine modification confers high thermal stability against denaturation and degradation. In a different context, in higher organisms, the epigenetic mark par excellence associated with gene silencing at CpG islands is C5-methylcytosine modification, which is also present in the prokaryotic genome, mediated by the Dcm enzyme.
+
+The presence of these methyl groups at specific atomic positions generates steric hindrance and a redistribution of electron density within the DNA major groove. As a consequence, methylation-sensitive restriction endonucleases have their conformational docking capacity blocked, preventing catalysis and serving as the fundamental analytical tool for mapping the epigenome.
+
+### Isoschizomerism, Neoschizomerism, and Heteroschizomerism
+
+In enzyme taxonomy, the study of enzymes that share identical or overlapping targets is formalized under the concept of schizomerism. These enzymes constitute essential analytical tools for discerning the methylation state of a specific locus.
+
+#### Isoschizomers
+
+These are defined as restriction enzymes isolated from different prokaryotic organisms that recognize the same nucleotide sequence and cleave at exactly the same position within that sequence. Although they recognize and cleave identically on naked or unmodified DNA, they frequently exhibit drastically opposite responses to the presence of methylated bases. The paradigmatic pair is HpaII (isolated from *Haemophilus parainfluenzae*) and MspI (isolated from *Moraxella species*).
+
+#### Neoschizomers
+
+These are enzymes that recognize the same target sequence but cleave at different nucleotide positions. SmaI (isolated from *Serratia marcescens*) and XmaI (isolated from *Xanthomonas malvacearum*) recognize the symmetric hexanucleotide sequence 5'-CCGGG-3'. However, SmaI cuts in the center, generating blunt ends (5'-CCC$\downarrow$GGG-3'), while XmaI cuts after the first cytosine, generating cohesive ends with 5' overhangs (5'-C$\downarrow$CCGGG-3'). Their sensitivity to internal cytosine modifications varies according to how their catalytic domains interact with the groove.
+
+#### Heteroschizomers
+
+These are restriction endonucleases that recognize slightly different sequences but generate identical cohesive ends (compatible overhangs), for example BamHI (5'-G$\downarrow$GATCC-3') and BglII (5'-A$\downarrow$GATCT-3'). When DNA fragments are digested with both enzymes, the resulting ends share the single-stranded 5'-GATC-3' overhang. These fragments can be covalently ligated, but the resulting hybrid site (5'-GGATCT-3') loses the original symmetry and can no longer be cleaved by either enzyme.
+
+### Molecular Mechanisms of Methylation Sensitivity and Resistance
+
+Interference by a methyl group (*-CH$_{3}$*) with the catalytic activity of an endonuclease is governed by thermodynamic principles of steric exclusion and alteration of the local electrostatic potential at the binding interface.
+
+#### Direct Steric Blockage in the Major Groove
+
+Type IIP enzymes make direct contacts with nitrogenous base atoms through protein loops rich in amino acids with polar or charged side chains. When a cytosine is methylated at the C5 position, or an adenine at N6, the methyl group projects directly into the space of the major groove.
+
+If the enzyme's binding pocket is designed exclusively to interact with the native hydrogen atom (Van der Waals radius $\approx$ 1.2 Å), introduction of the methyl group (Van der Waals radius $\approx$ 2.0 Å) generates a massive steric clash. This mechanically prevents the protein from performing the DNA *kinking* required to bring the PD-(D/E)XK motif residues into proximity with the phosphate backbone.
+
+#### Electronic Modulation and Allosteric Inhibition
+
+Methylation affects the intrinsic dipole moment and the base-stacking energy of adjacent bases. This can locally rigidify the double helix, increasing the free energy required to thermally destabilize DNA during the *induced-fit* process. The enzyme-DNA complex becomes trapped in a high-free-energy, non-specific binding state ($\Delta$ G), aborting progression toward the catalytic transition state that would otherwise be facilitated by the Mg$^{2+}$ ion.
+
+### Restriction-Enzyme-Based Methylation Assays
+
+The analytical exploitation of methylation sensitivity has enabled the development of robust molecular assays for quantifying cellular epigenetic status.
+
+#### The Classical HpaII/MspI Isoschizomer Assay
+
+This assay exploits the differential catalytic-penetration properties of the isoschizomer pair with respect to CpG dinucleotide methylation within the sequence 5'-CCGG-3'. HpaII is strictly inhibited by the presence of 5mC or 4mC at the internal cytosine of the target sequence (5'-C$\downarrow$CGG-3'). In contrast, MspI is completely indifferent to methylation of that same internal cytosine, although it is inhibited if the external cytosine is modified.
+
+After genomic DNA digestion in parallel tubes, the fragments are analyzed by agarose gel electrophoresis or quantitative PCR (qPCR) amplification. If a locus is methylated, the PCR amplicon will remain intact in the HpaII-treated tube, generating a fluorescence signal, whereas it will disappear in the MspI-treated tube due to physical cleavage of the DNA template.
+
+#### Methylation-Dependent Restriction Enzyme (MDRE) Assays
+
+Unlike HpaII, enzymes such as those of the McrBC family (Type IV) or the commercial endonuclease LpnPI require DNA to be methylated in order to cleave. LpnI recognizes the sequence 5'-(G/A)mCDG-3' and cleaves at a fixed downstream distance. Its combined use with next-generation sequencing (NGS) allows direct, digital mapping of modified cytosines without the need to subject DNA to degradative chemical treatments such as sodium bisulfite conversion.

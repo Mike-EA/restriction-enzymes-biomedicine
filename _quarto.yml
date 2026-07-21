@@ -1,0 +1,117 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Restriction Enzymes"
+  subtitle: "Fundamentals and Experimental Designs"
+  author: "Miguel Esparza Armenta"
+  date: "2026"
+  date-format: "YYYY"
+  # cover-image: cover.png        # Descomenta cuando tengas la portada (SVG/PNG)
+  # favicon: favicon.png          # Descomenta cuando tengas el favicon
+
+  # Barra superior — sobria, sin buscador redundante con el sidebar
+  navbar:
+    background: primary
+    pinned: true
+    right:
+      - icon: github
+        href: https://github.com/Mike-EA/restriction-enzymes-biomedicine
+        aria-label: "Repositorio en GitHub"
+
+  # Navegación lateral
+  sidebar:
+    style: "docked"
+    search: true
+    collapse-level: 2
+    border: true
+    tools: []                     # Evita duplicar el ícono de GitHub aquí
+
+  page-navigation: true
+  back-to-top-navigation: true
+  page-footer:
+    left: "© 2026 Miguel Esparza Armenta"
+    right:
+      - icon: github
+        href: https://github.com/Mike-EA/restriction-enzymes-biomedicine
+
+  # Estructura del libro
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - part: "Fundamentals"
+      chapters:
+        - chapter1.qmd
+        - chapter2.qmd
+    - part: "In silico Experimental Designs"
+      chapters:
+        - chapter3.qmd
+
+  reader-mode: true                # Oculta navbar/sidebar en modo lectura enfocada
+
+# Motor de ejecución (código R vía Jupyter/R kernel, o considerar knitr — ver nota)
+execute:
+  #engine: jupyter
+  message: true
+  freeze: auto                     # Cachea resultados; solo re-ejecuta si cambia el .qmd
+  warning: false                   # Oculta warnings de R/Python en el output final
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+      dark: [cyborg, custom.scss]
+    mainfont: "system-ui, -apple-system, sans-serif"
+    monofont: "system-ui, -apple-system, sans-serif"
+    header-font: "system-ui, -apple-system, sans-serif"
+    fontsize: 1.05rem
+    linkcolor: "#3A6285"
+
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    number-sections: true
+    number-depth: 2
+
+    # Presentación de código — clave para el capítulo 3 (R)
+    code-fold: show               # Visible por defecto; "true" lo oculta si prefieres
+    code-summary: "Show / hide code"
+    code-copy: true
+    code-line-numbers: false
+    code-overflow: wrap
+    highlight-style:
+      light: tango
+      dark: dracula
+
+    # Figuras vectorizadas: SVG escala perfecto sin fondo
+    fig-format: svg
+    fig-align: center
+    fig-responsive: true
+    embed-resources: false
+
+    smooth-scroll: true
+    link-external-icon: true
+    link-external-newwindow: true
+
+    grid:
+      sidebar-width: 260px
+      body-width: 760px          # Columna de lectura angosta = mayor legibilidad
+      margin-width: 220px
+
+  # Salida PDF opcional para distribución impresa/formal
+  pdf:
+    documentclass: scrbook
+    classoption: [oneside]
+    mainfont: "system-ui, -apple-system, sans-serif"
+    sansfont: "system-ui, -apple-system, sans-serif"
+    monofont: "JetBrains Mono"
+    colorlinks: true
+    linkcolor: NavyBlue
+    urlcolor: NavyBlue
+    citecolor: NavyBlue
+    fig-format: pdf              # SVG se rasteriza mal en LaTeX; usar PDF vectorial
+    toc: true
+    number-sections: true
+    geometry:
+      - margin=1in
