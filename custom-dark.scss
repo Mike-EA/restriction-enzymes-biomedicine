@@ -1,0 +1,87 @@
+/*-- scss:defaults --*/
+
+// Colores base
+$body-bg: #161B22;
+$body-color: #D8DEE9;
+$link-color: #79A6D2;
+
+$headings-color: #B9D4EC;
+
+$sidebar-bg: #1D2530;
+$sidebar-fg: #C5CDD8;
+
+$navbar-bg: #16283D;
+$navbar-fg: #F2F5F8;
+$navbar-hl: #B9D4EC;
+
+$code-color: #B9D4EC;
+$code-bg: #1D2530;
+$code-block-bg: #1D2530;
+
+$border-color: #303844;
+$table-border-color: #303844;
+
+
+/*-- scss:rules --*/
+
+body {
+  background-color: #161B22;
+  color: #D8DEE9;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #B9D4EC;
+}
+
+h1.title {
+  border-bottom-color: #303844;
+}
+
+h2 {
+  border-bottom-color: #303844;
+}
+
+#quarto-sidebar {
+  border-right-color: #303844;
+}
+
+.sidebar-item-text {
+  color: #C5CDD8;
+}
+
+.sidebar-item.active > .sidebar-item-container > .sidebar-item-text {
+  color: #B9D4EC;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  color: #B9D4EC;
+  border-left-color: #79A6D2;
+}
+
+pre.sourceCode,
+div.sourceCode {
+  background-color: #1D2530;
+  border-left-color: #79A6D2;
+}
+
+pre.cell-output,
+div.cell-output pre {
+  background-color: #12161C;
+  border-color: #303844;
+  color: #B8C2CF;
+}
+
+blockquote {
+  border-left-color: #40566D;
+  color: #AEB8C5;
+}
+
+.table thead th {
+  color: #B9D4EC;
+  border-bottom-color: #79A6D2;
+}
+
+figcaption,
+.figure-caption {
+  color: #AEB8C5;
+}

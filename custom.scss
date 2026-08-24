@@ -240,21 +240,3 @@ blockquote {
   padding-left: 1.2rem;
 }
 
-// -------------------------------------------------------------------------
-// Modo oscuro — mismo espíritu, invertido con cuidado (no negro puro)
-// -------------------------------------------------------------------------
-.quarto-dark {
-  --paper-dark: #161B22;
-  --paper-dark-alt: #1D2530;
-
-  body { background-color: var(--paper-dark); }
-
-  pre.sourceCode, div.sourceCode {
-    background-color: var(--paper-dark-alt);
-  }
-
-  pre.cell-output, div.cell-output pre {
-    background-color: #12161C;
-    border-color: #2A313C;
-  }
-}

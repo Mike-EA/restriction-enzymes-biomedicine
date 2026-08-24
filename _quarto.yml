@@ -8,47 +8,48 @@ book:
   author: "Miguel Esparza Armenta"
   date: "2026"
   date-format: "YYYY"
-  # cover-image: cover.png        # Descomenta cuando tengas la portada (SVG/PNG)
-  # favicon: favicon.png          # Descomenta cuando tengas el favicon
 
-  # Barra superior — sobria, sin buscador redundante con el sidebar
+  description: >
+    An open educational book exploring the biological foundations,
+    biomedical applications, and experimental design of restriction enzymes.
+
+  #cover-image: cover.png
+  #cover-image-alt: "Cover of Restriction Enzymes: Fundamentals and Experimental Designs"
+
   navbar:
     background: primary
     pinned: true
     right:
       - icon: github
         href: https://github.com/Mike-EA/restriction-enzymes-biomedicine
-        aria-label: "Repositorio en GitHub"
+        aria-label: "Repository on GitHub"
 
-  # Navegación lateral
   sidebar:
     style: "docked"
     search: true
     collapse-level: 2
     border: true
-    tools: []                     # Evita duplicar el ícono de GitHub aquí
+    tools: []
 
   page-navigation: true
   back-to-top-navigation: true
+
   page-footer:
     left: "© 2026 Miguel Esparza Armenta"
     right:
       - icon: github
         href: https://github.com/Mike-EA/restriction-enzymes-biomedicine
+        aria-label: "Repository on GitHub"
 
-  # Estructura del libro
   chapters:
     - index.qmd
-    - intro.qmd
-    - part: "Fundamentals"
+
+    - part: "Part I — Fundamentals"
       chapters:
         - chapter1.qmd
         - chapter2.qmd
-    - part: "In silico Experimental Designs"
-      chapters:
-        - chapter3.qmd
 
-  reader-mode: true                # Oculta navbar/sidebar en modo lectura enfocada
+  reader-mode: true
 
 # Motor de ejecución (código R vía Jupyter/R kernel, o considerar knitr — ver nota)
 execute:
@@ -61,7 +62,8 @@ format:
   html:
     theme:
       light: [cosmo, custom.scss]
-      dark: [cyborg, custom.scss]
+      dark: [cyborg, custom-dark.scss]
+    respect-user-color-scheme: true  
     mainfont: "system-ui, -apple-system, sans-serif"
     monofont: "system-ui, -apple-system, sans-serif"
     header-font: "system-ui, -apple-system, sans-serif"
@@ -99,19 +101,3 @@ format:
       body-width: 760px          # Columna de lectura angosta = mayor legibilidad
       margin-width: 220px
 
-  # Salida PDF opcional para distribución impresa/formal
-  pdf:
-    documentclass: scrbook
-    classoption: [oneside]
-    mainfont: "system-ui, -apple-system, sans-serif"
-    sansfont: "system-ui, -apple-system, sans-serif"
-    monofont: "JetBrains Mono"
-    colorlinks: true
-    linkcolor: NavyBlue
-    urlcolor: NavyBlue
-    citecolor: NavyBlue
-    fig-format: pdf              # SVG se rasteriza mal en LaTeX; usar PDF vectorial
-    toc: true
-    number-sections: true
-    geometry:
-      - margin=1in

@@ -1,5 +1,120 @@
-# Preface {.unnumbered}
+---
+description: "An open educational book exploring the biological foundations, biomedical applications, and experimental design of restriction enzymes."
+---
 
-This is a Quarto book.
+# Restriction Enzymes
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+## Fundamentals and Experimental Designs
+
+**Miguel Esparza Armenta**
+
+---
+
+![Restriction Enzymes — Fundamentals and Experimental Designs](cover.png){fig-alt="Conceptual representation of restriction enzymes, DNA sequence analysis, and in silico experimental design." fig-align="center" width="85%"}
+
+---
+
+## About this book
+
+**Restriction Enzymes: Fundamentals and Experimental Designs** is an open educational book focused on the biological principles, biomedical applications, and experimental use of restriction endonucleases.
+
+The book is designed to connect fundamental molecular biology with the practical reasoning required to design and interpret restriction-enzyme experiments.
+
+Rather than treating restriction enzymes simply as molecular biology reagents, this work approaches them as a bridge between **biological mechanisms, sequence analysis, computational design, and experimental validation**.
+
+---
+
+## From molecular principles to experimental design
+
+The book follows a progressive path:
+
+**Biology → Biomedicine → *In silico* design → *In vitro* validation**
+
+The first part establishes the molecular and biochemical foundations necessary to understand how restriction systems recognize and cleave DNA.
+
+The subsequent chapters will build upon these principles to explore how restriction enzymes can be used to investigate genetic variation, design molecular assays, and develop reproducible experimental workflows.
+
+---
+
+## What you will find here
+
+### 🧬 Biological foundations
+
+The molecular organization, taxonomy, catalytic mechanisms, recognition specificity, and biophysical principles underlying restriction systems.
+
+### 🧪 Biomedical applications
+
+The use of restriction enzymes in molecular diagnostics, mutation screening, PCR-RFLP, and other biomedical applications.
+
+### 💻 *In silico* experimental design
+
+Computational approaches for analyzing DNA sequences, identifying restriction sites, designing primers, predicting amplicons, and simulating enzymatic digestion.
+
+### 🔬 *In vitro* validation
+
+The experimental translation of computational predictions into laboratory workflows, including PCR amplification, restriction digestion, and electrophoretic analysis.
+
+---
+
+## Current edition
+
+This book is being developed progressively.
+
+### Available now
+
+**Part I — Fundamentals**
+
+- **Chapter 1 — Molecular Principles, Taxonomy, and Biophysics of Restriction Systems**
+- **Chapter 2 — Biomedical Applications of Restriction Endonucleases**
+
+These chapters establish the theoretical foundation required for the experimental and computational material developed in subsequent sections.
+
+### In development
+
+Future chapters will expand the book toward:
+
+- *In silico* restriction analysis
+- Primer and amplicon design
+- PCR-RFLP experimental design
+- Computational simulation of restriction digestion
+- *In vitro* experimental workflows
+- Interpretation of experimental results
+
+New material will be incorporated as each chapter reaches a suitable stage of completion.
+
+---
+
+## Who is this book for?
+
+This resource is intended primarily for students and learners of:
+
+- Molecular biology
+- Biochemistry
+- Genetics
+- Biotechnology
+- Biomedical sciences
+- Clinical laboratory sciences
+
+It may also be useful to researchers and laboratory professionals interested in restriction-enzyme-based experimental design.
+
+The material assumes a basic familiarity with DNA structure and molecular biology, while developing the specific concepts necessary to understand restriction systems in greater depth.
+
+---
+
+## An evolving open resource
+
+This is a living book.
+
+The repository is intentionally maintained as an open project so that the material can evolve alongside the development of the computational and experimental workflows described throughout the book.
+
+The theoretical chapters provide the foundation. The later chapters will progressively transform that foundation into practical computational and experimental methodologies.
+
+---
+
+::: {.callout-note}
+## About the project
+
+The source code, manuscript, computational workflows, and supporting resources for this book are maintained openly on GitHub.
+
+The book is continuously evolving as new chapters and experimental designs are developed.
+:::
