@@ -5,7 +5,7 @@ An open educational book exploring the biological foundations, biomedical applic
 
 > **From molecular mechanisms to experimental validation.**
 
-[![Read the book](https://img.shields.io/badge/📖%20Read%20the%20book-Coming%20soon-2ea44f?style=for-the-badge)](#read-the-book)
+[![Read the book](https://img.shields.io/badge/📖%20Read%20the%20book-2ea44f?style=for-the-badge)](https://mike-ea.github.io/restriction-enzymes-biomedicine/)
 
 ---
 
@@ -158,24 +158,34 @@ The book is being developed incrementally.
 - Chapter 1 — Molecular Principles, Taxonomy, and Biophysics of Restriction Systems
 - Chapter 2 — Biomedical Applications of Restriction Endonucleases
 
-### Coming next
+### Future development
 
-- Chapter 3 — In Silico Experimental Design
-- Chapter 4 — In Vitro Experimental Validation
+The next stage of the project will extend the book toward computational and experimental workflows.
 
-New chapters and experimental examples will be added as they are completed.
+Planned topics include:
+
+- DNA sequence analysis
+- Restriction-site mapping
+- Primer design
+- PCR *in silico*
+- Simulated restriction digestion
+- Prediction of expected DNA fragments
+- Interpretation of molecular results
+- Translation of computational predictions into laboratory experiments
+
+These materials are currently being developed separately from the stable version of the book.
 
 ---
 
 ## Read the book
 
-The complete book is being developed as an open HTML publication using [Quarto](https://quarto.org/).
+The current edition is available as an open HTML book:
 
-**📖 The online book will be available here:**
+**📖 Read the book:**
 
 > **https://mike-ea.github.io/restriction-enzymes-biomedicine/**
 
-The source files, references, computational resources, and development history are available in this repository.
+The book is designed for comfortable reading in a web browser and includes responsive navigation, searchable content, light/dark appearance, and a layout optimized for scientific reading.
 
 ---
 
@@ -203,30 +213,30 @@ restriction-enzymes-biomedicine/
 │
 ├── chapter1.qmd
 ├── chapter2.qmd
-├── chapter3.qmd
-├── chapter4.qmd
-│
 ├── index.qmd
-├── intro.qmd
-├── references.qmd
 │
 ├── references.bib
 ├── _quarto.yml
 ├── custom.scss
+├── custom-dark.scss
 ├── cover.png
 │
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 The book is written using [Quarto](https://quarto.org/) and published as an HTML book.
 
+Generated files such as `_book/`, Quarto caches, and execution artifacts are not part of the stable source tree.
+
+Experimental material for future chapters is developed separately and is not included in the current published version.
 ---
 
 ## Development
 
 This book is an evolving project.
 
-The first edition focuses on establishing a strong theoretical foundation before progressively incorporating computational and experimental workflows.
+The current edition establishes the theoretical foundation before introducing computational and experimental workflows.
 
 The development philosophy is:
 
